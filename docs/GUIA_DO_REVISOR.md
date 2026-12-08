@@ -2,6 +2,8 @@
 
 Este guia é para quem vai revisar traduções das light novels. O objetivo da revisão é garantir **leitura fluida em português brasileiro**, fidelidade ao original e consistência rigorosa com a lore e o glossário da Type-Moon.
 
+Padrão central: `D:\Fate Café` (vault). Em caso de conflito, o vault vence este guia.
+
 ---
 
 ## 1. Como funciona a estrutura de um volume
@@ -91,13 +93,13 @@ Ficam sempre no original em inglês:
 | Original | Forma em PT-BR | Proibido / Evitar |
 |---|---|---|
 | `Magecraft` | **Magia** | Feitiçaria, Magilúdio |
-| `Magic` (True Magic) | **Verdadeira Magia** | - |
+| `Magic` (True Magic) | **Magia Verdadeira** | Verdadeira Magia |
 | `Magic Circuit` | **Circuito Mágico** | - |
 | `Magic Crest` | **Brasão Mágico** | Crista Mágica |
 | `Mystic Code` | **Artefato Místico** | Código Místico |
 | `Bounded Field` | **Campo Limitado** | Barreira Limitada |
 | `Noble Phantasm` | **Fantasma Nobre** | Nobre Fantasma |
-| `Command Spell` | **Feitiço de Comando** | Selo de Comando |
+| `Command Spell` | **Selo de Comando** | Feitiço de Comando |
 | `Clock Tower` | **Torre do Relógio** | - |
 | `Holy Grail War` | **Guerra do Santo Graal** | - |
 
