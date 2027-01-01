@@ -11,5 +11,6 @@
     <navPoint id="n6" playOrder="6"><navLabel><text>4/</text></navLabel><content src="text/capitulo-25.xhtml"/></navPoint>
     <navPoint id="n7" playOrder="7"><navLabel><text>5/</text></navLabel><content src="text/capitulo-37.xhtml"/></navPoint>
     <navPoint id="n8" playOrder="8"><navLabel><text>4.5/</text></navLabel><content src="text/capitulo-46.xhtml"/></navPoint>
+    <navPoint id="n9" playOrder="9"><navLabel><text>Personagens</text></navLabel><content src="text/personagens.xhtml"/></navPoint>
   </navMap>
 </ncx>

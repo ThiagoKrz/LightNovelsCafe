@@ -9,7 +9,7 @@
     <dc:language>pt-BR</dc:language>
     <dc:contributor>Tradução: mj-r2 (Seven Nights)</dc:contributor>
     <dc:contributor>Revisão: Marshmelio</dc:contributor>
-    <meta property="dcterms:modified">2027-01-01T00:00:00Z</meta>
+    <meta property="dcterms:modified">2027-01-01T13:39:02Z</meta>
     <meta property="rendition:layout">reflowable</meta>
     <meta name="primary-writing-mode" content="horizontal-lr"/>
     <meta name="cover" content="capa-img"/>
@@ -27,6 +27,8 @@
     <item id="capitulo-25" href="text/capitulo-25.xhtml" media-type="application/xhtml+xml"/>
     <item id="capitulo-37" href="text/capitulo-37.xhtml" media-type="application/xhtml+xml"/>
     <item id="capitulo-46" href="text/capitulo-46.xhtml" media-type="application/xhtml+xml"/>
+    <item id="personagens-img" href="images/personagens.jpg" media-type="image/jpeg"/>
+    <item id="personagens" href="text/personagens.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine toc="ncx" page-progression-direction="ltr">
     <itemref idref="capa"/>
@@ -37,5 +39,6 @@
     <itemref idref="capitulo-25"/>
     <itemref idref="capitulo-37"/>
     <itemref idref="capitulo-46"/>
+    <itemref idref="personagens"/>
   </spine>
 </package>
