@@ -28,4 +28,4 @@ Em *Apocrypha* 3 foram corrigidos o fechamento de uma divisão e os caminhos de 
 
 **Exceção de validação em Apocrypha 5.** O validador acusa falta de `../images/00015.jpeg` nos arquivos 021 e 025. Nas duas passagens o original usa a imagem de um caractere japonês, com classe `gaiji`, dentro do verbo traduzido como “usurpar”. O arquivo de imagem permanece no EPUB. As duas ocorrências foram conferidas antes da publicação com a opção `--forcar`. Qualquer outro erro exige nova conferência.
 
-O verificador do vault apontou zero erros e 148 avisos. Foram preservados os travessões de abertura para revisão em contexto, o texto japonês de créditos e títulos, a leitura “Master of Babel” e a referência cinematográfica com “Mystery”. Os registros de revisão integral em `REVISAO.md` ficam a cargo dos revisores de cada capítulo.
+O verificador do vault apontou zero erros e 147 avisos. Foram preservados os travessões de abertura para revisão em contexto, o texto japonês de créditos e títulos, a leitura “Master of Babel” e a referência cinematográfica com “Mystery”. Os registros de revisão integral em `REVISAO.md` ficam a cargo dos revisores de cada capítulo.
