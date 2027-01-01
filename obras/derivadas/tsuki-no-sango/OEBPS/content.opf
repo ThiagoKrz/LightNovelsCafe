@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uuid" xml:lang="pt-BR">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="uuid">urn:uuid:5dc30b64-d8a9-58a4-ad0e-5109bd9c4f78</dc:identifier>
+    <dc:title>Tsuki no Sango</dc:title>
+    <dc:creator>Kinoko Nasu</dc:creator>
+    <dc:publisher>TYPE-MOON</dc:publisher>
+    <dc:date>2011-10-30</dc:date>
+    <dc:language>pt-BR</dc:language>
+    <dc:contributor>Ilustrações: Takashi Takeuchi e Aikura Chihiro</dc:contributor>
+    <dc:contributor>Edição em português: Novel JP</dc:contributor>
+    <meta property="dcterms:modified">2027-01-01T00:00:00Z</meta>
+    <meta property="rendition:layout">reflowable</meta>
+    <meta name="primary-writing-mode" content="horizontal-lr"/>
+    <meta name="cover" content="capa-img"/>
+  </metadata>
+  <manifest>
+    <item id="css" href="book.css" media-type="text/css"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="capa-img" href="images/capa-img.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="rosto-img" href="images/rosto-img.jpg" media-type="image/jpeg"/>
+    <item id="sumario-original-img" href="images/sumario-original-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-1-img" href="images/arte-1-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-2-img" href="images/arte-2-img.jpg" media-type="image/jpeg"/>
+    <item id="abertura-6" href="images/abertura-6.png" media-type="image/png"/>
+    <item id="abertura-14" href="images/abertura-14.png" media-type="image/png"/>
+    <item id="abertura-24" href="images/abertura-24.png" media-type="image/png"/>
+    <item id="abertura-41" href="images/abertura-41.png" media-type="image/png"/>
+    <item id="capa" href="text/capa.xhtml" media-type="application/xhtml+xml"/>
+    <item id="rosto" href="text/rosto.xhtml" media-type="application/xhtml+xml"/>
+    <item id="sumario" href="text/sumario.xhtml" media-type="application/xhtml+xml"/>
+    <item id="sumario-original" href="text/sumario-original.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-1" href="text/arte-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-2" href="text/arte-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-6" href="text/capitulo-6.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-14" href="text/capitulo-14.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-24" href="text/capitulo-24.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-41" href="text/capitulo-41.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx" page-progression-direction="ltr">
+    <itemref idref="capa"/>
+    <itemref idref="rosto"/>
+    <itemref idref="sumario"/>
+    <itemref idref="sumario-original"/>
+    <itemref idref="arte-1"/>
+    <itemref idref="arte-2"/>
+    <itemref idref="capitulo-6"/>
+    <itemref idref="capitulo-14"/>
+    <itemref idref="capitulo-24"/>
+    <itemref idref="capitulo-41"/>
+  </spine>
+</package>

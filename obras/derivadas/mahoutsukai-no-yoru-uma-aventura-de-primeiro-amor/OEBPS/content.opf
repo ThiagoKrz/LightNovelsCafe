@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uuid" xml:lang="pt-BR">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="uuid">urn:uuid:08a10675-f5d3-566c-a495-7c833346ebc8</dc:identifier>
+    <dc:title>Mahoutsukai no Yoru: Uma Aventura de Primeiro Amor</dc:title>
+    <dc:creator>Kinoko Nasu</dc:creator>
+    <dc:publisher>TYPE-MOON</dc:publisher>
+    <dc:date>2012-04-12</dc:date>
+    <dc:language>pt-BR</dc:language>
+    <dc:contributor>Tradução: mj-r2 (Seven Nights)</dc:contributor>
+    <dc:contributor>Revisão: Marshmelio</dc:contributor>
+    <meta property="dcterms:modified">2027-01-01T00:00:00Z</meta>
+    <meta property="rendition:layout">reflowable</meta>
+    <meta name="primary-writing-mode" content="horizontal-lr"/>
+    <meta name="cover" content="capa-img"/>
+  </metadata>
+  <manifest>
+    <item id="css" href="book.css" media-type="text/css"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="capa-img" href="images/capa-img.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="capa" href="text/capa.xhtml" media-type="application/xhtml+xml"/>
+    <item id="creditos" href="text/creditos.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-3" href="text/capitulo-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-10" href="text/capitulo-10.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-15" href="text/capitulo-15.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-25" href="text/capitulo-25.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-37" href="text/capitulo-37.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-46" href="text/capitulo-46.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx" page-progression-direction="ltr">
+    <itemref idref="capa"/>
+    <itemref idref="creditos"/>
+    <itemref idref="capitulo-3"/>
+    <itemref idref="capitulo-10"/>
+    <itemref idref="capitulo-15"/>
+    <itemref idref="capitulo-25"/>
+    <itemref idref="capitulo-37"/>
+    <itemref idref="capitulo-46"/>
+  </spine>
+</package>

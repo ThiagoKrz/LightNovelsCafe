@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uuid" xml:lang="pt-BR">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="uuid">urn:uuid:2815ea5a-6e8b-5f7f-a8ac-68476679b1d0</dc:identifier>
+    <dc:title>Jardim de Avalon</dc:title>
+    <dc:creator>Kinoko Nasu</dc:creator>
+    <dc:publisher>TYPE-MOON</dc:publisher>
+    <dc:date>2015-03-25</dc:date>
+    <dc:language>pt-BR</dc:language>
+    <dc:contributor>Tradução: mj-r2 (Seven Nights)</dc:contributor>
+    <dc:contributor>Ilustrações: Takashi Takeuchi e Taiki</dc:contributor>
+    <meta property="dcterms:modified">2027-01-01T00:00:00Z</meta>
+    <meta property="rendition:layout">reflowable</meta>
+    <meta name="primary-writing-mode" content="horizontal-lr"/>
+    <meta name="cover" content="capa-img"/>
+  </metadata>
+  <manifest>
+    <item id="css" href="book.css" media-type="text/css"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="capa-img" href="images/capa-img.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="rosto-img" href="images/rosto-img.jpg" media-type="image/jpeg"/>
+    <item id="frontispicio-img" href="images/frontispicio-img.jpg" media-type="image/jpeg"/>
+    <item id="camlann-img" href="images/camlann-img.jpg" media-type="image/jpeg"/>
+    <item id="contracapa-img" href="images/contracapa-img.jpg" media-type="image/jpeg"/>
+    <item id="capa" href="text/capa.xhtml" media-type="application/xhtml+xml"/>
+    <item id="rosto" href="text/rosto.xhtml" media-type="application/xhtml+xml"/>
+    <item id="frontispicio" href="text/frontispicio.xhtml" media-type="application/xhtml+xml"/>
+    <item id="sumario" href="text/sumario.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-5" href="text/capitulo-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-10" href="text/capitulo-10.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-19" href="text/capitulo-19.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-23" href="text/capitulo-23.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-30" href="text/capitulo-30.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-33" href="text/capitulo-33.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-39" href="text/capitulo-39.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-44" href="text/capitulo-44.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-47" href="text/capitulo-47.xhtml" media-type="application/xhtml+xml"/>
+    <item id="camlann" href="text/camlann.xhtml" media-type="application/xhtml+xml"/>
+    <item id="capitulo-52" href="text/capitulo-52.xhtml" media-type="application/xhtml+xml"/>
+    <item id="creditos" href="text/creditos.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contracapa" href="text/contracapa.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx" page-progression-direction="ltr">
+    <itemref idref="capa"/>
+    <itemref idref="rosto"/>
+    <itemref idref="frontispicio"/>
+    <itemref idref="sumario"/>
+    <itemref idref="capitulo-5"/>
+    <itemref idref="capitulo-10"/>
+    <itemref idref="capitulo-19"/>
+    <itemref idref="capitulo-23"/>
+    <itemref idref="capitulo-30"/>
+    <itemref idref="capitulo-33"/>
+    <itemref idref="capitulo-39"/>
+    <itemref idref="capitulo-44"/>
+    <itemref idref="capitulo-47"/>
+    <itemref idref="camlann"/>
+    <itemref idref="capitulo-52"/>
+    <itemref idref="creditos"/>
+    <itemref idref="contracapa"/>
+  </spine>
+</package>

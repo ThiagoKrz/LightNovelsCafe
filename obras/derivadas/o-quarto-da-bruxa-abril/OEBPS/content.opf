@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uuid" xml:lang="pt-BR">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="uuid">urn:uuid:43ebd997-0e33-5818-a2da-9c899b23a7ab</dc:identifier>
+    <dc:title>O Quarto da Bruxa Abril</dc:title>
+    <dc:creator>Hoshizora Meteo</dc:creator>
+    <dc:publisher>TYPE-MOON</dc:publisher>
+    <dc:date>2011-04-01</dc:date>
+    <dc:language>pt-BR</dc:language>
+    <dc:contributor>Ilustrações: Aikura Chihiro</dc:contributor>
+    <dc:contributor>Tradução: Marshmelio e mj-r2 (Seven Nights)</dc:contributor>
+    <dc:contributor>Revisão: Marshmelio</dc:contributor>
+    <dc:contributor>Edição: Nal</dc:contributor>
+    <meta property="dcterms:modified">2027-01-01T00:00:00Z</meta>
+    <meta property="rendition:layout">reflowable</meta>
+    <meta name="primary-writing-mode" content="horizontal-lr"/>
+    <meta name="cover" content="capa-img"/>
+  </metadata>
+  <manifest>
+    <item id="css" href="book.css" media-type="text/css"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="capa-img" href="images/capa-img.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="arte-2-img" href="images/arte-2-img.png" media-type="image/png"/>
+    <item id="arte-3-img" href="images/arte-3-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-4-img" href="images/arte-4-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-5-img" href="images/arte-5-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-6-img" href="images/arte-6-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-7-img" href="images/arte-7-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-8-img" href="images/arte-8-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-9-img" href="images/arte-9-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-10-img" href="images/arte-10-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-11-img" href="images/arte-11-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-12-img" href="images/arte-12-img.jpg" media-type="image/jpeg"/>
+    <item id="arte-13-img" href="images/arte-13-img.jpg" media-type="image/jpeg"/>
+    <item id="capa" href="text/capa.xhtml" media-type="application/xhtml+xml"/>
+    <item id="historia" href="text/historia.xhtml" media-type="application/xhtml+xml"/>
+    <item id="posfacio" href="text/posfacio.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-2" href="text/arte-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-3" href="text/arte-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-4" href="text/arte-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-5" href="text/arte-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-6" href="text/arte-6.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-7" href="text/arte-7.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-8" href="text/arte-8.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-9" href="text/arte-9.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-10" href="text/arte-10.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-11" href="text/arte-11.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-12" href="text/arte-12.xhtml" media-type="application/xhtml+xml"/>
+    <item id="arte-13" href="text/arte-13.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx" page-progression-direction="ltr">
+    <itemref idref="capa"/>
+    <itemref idref="historia"/>
+    <itemref idref="posfacio"/>
+    <itemref idref="arte-2"/>
+    <itemref idref="arte-3"/>
+    <itemref idref="arte-4"/>
+    <itemref idref="arte-5"/>
+    <itemref idref="arte-6"/>
+    <itemref idref="arte-7"/>
+    <itemref idref="arte-8"/>
+    <itemref idref="arte-9"/>
+    <itemref idref="arte-10"/>
+    <itemref idref="arte-11"/>
+    <itemref idref="arte-12"/>
+    <itemref idref="arte-13"/>
+  </spine>
+</package>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head><meta name="dtb:uid" content="urn:uuid:08a10675-f5d3-566c-a495-7c833346ebc8"/><meta name="dtb:depth" content="1"/><meta name="dtb:totalPageCount" content="0"/><meta name="dtb:maxPageNumber" content="0"/></head>
+  <docTitle><text>Mahoutsukai no Yoru: Uma Aventura de Primeiro Amor</text></docTitle>
+  <navMap>
+    <navPoint id="n1" playOrder="1"><navLabel><text>Capa</text></navLabel><content src="text/capa.xhtml"/></navPoint>
+    <navPoint id="n2" playOrder="2"><navLabel><text>Créditos</text></navLabel><content src="text/creditos.xhtml"/></navPoint>
+    <navPoint id="n3" playOrder="3"><navLabel><text>1/</text></navLabel><content src="text/capitulo-3.xhtml"/></navPoint>
+    <navPoint id="n4" playOrder="4"><navLabel><text>2/</text></navLabel><content src="text/capitulo-10.xhtml"/></navPoint>
+    <navPoint id="n5" playOrder="5"><navLabel><text>3/</text></navLabel><content src="text/capitulo-15.xhtml"/></navPoint>
+    <navPoint id="n6" playOrder="6"><navLabel><text>4/</text></navLabel><content src="text/capitulo-25.xhtml"/></navPoint>
+    <navPoint id="n7" playOrder="7"><navLabel><text>5/</text></navLabel><content src="text/capitulo-37.xhtml"/></navPoint>
+    <navPoint id="n8" playOrder="8"><navLabel><text>4.5/</text></navLabel><content src="text/capitulo-46.xhtml"/></navPoint>
+  </navMap>
+</ncx>

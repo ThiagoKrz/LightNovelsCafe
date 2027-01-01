@@ -1,0 +1,15 @@
+@charset "UTF-8";
+html { writing-mode: horizontal-tb; }
+body { margin: 4%; font-family: serif; line-height: 1.58; }
+p { margin: 0; text-indent: 1.35em; }
+h1, h2, h3 { text-align: center; line-height: 1.25; break-after: avoid; }
+h1 { font-size: 1.45em; margin: 1.6em 0 1.3em; }
+h2 { font-size: 1.15em; margin: 1.5em 0 1em; }
+p.gap { margin-top: 1em; }
+p.center, .credits p { text-align: center; text-indent: 0; margin: .6em 0; }
+div.break { text-align: center; margin: 1.25em 0; break-after: avoid; }
+body.p-image { margin: 0; padding: 0; text-align: center; }
+.illustration { margin: 0; padding: 0; text-align: center; }
+.illustration img { display: block; max-width: 100%; max-height: 100vh; object-fit: contain; margin: 0 auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+.chapter-art { display: block; width: 100%; height: auto; max-height: 35vh; object-fit: contain; margin: 0 auto 1em; }

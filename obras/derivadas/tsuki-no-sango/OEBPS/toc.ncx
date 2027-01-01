@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head><meta name="dtb:uid" content="urn:uuid:5dc30b64-d8a9-58a4-ad0e-5109bd9c4f78"/><meta name="dtb:depth" content="1"/><meta name="dtb:totalPageCount" content="0"/><meta name="dtb:maxPageNumber" content="0"/></head>
+  <docTitle><text>Tsuki no Sango</text></docTitle>
+  <navMap>
+    <navPoint id="n1" playOrder="1"><navLabel><text>Capa</text></navLabel><content src="text/capa.xhtml"/></navPoint>
+    <navPoint id="n2" playOrder="2"><navLabel><text>Sumário</text></navLabel><content src="text/sumario.xhtml"/></navPoint>
+    <navPoint id="n3" playOrder="3"><navLabel><text>Capítulo 1</text></navLabel><content src="text/capitulo-6.xhtml"/></navPoint>
+    <navPoint id="n4" playOrder="4"><navLabel><text>Capítulo 2</text></navLabel><content src="text/capitulo-14.xhtml"/></navPoint>
+    <navPoint id="n5" playOrder="5"><navLabel><text>Capítulo 3</text></navLabel><content src="text/capitulo-24.xhtml"/></navPoint>
+    <navPoint id="n6" playOrder="6"><navLabel><text>Capítulo 4</text></navLabel><content src="text/capitulo-41.xhtml"/></navPoint>
+  </navMap>
+</ncx>

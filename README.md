@@ -35,6 +35,8 @@ Aqui ficam as oficinas de trabalho de cada volume, os textos originais, o gloss�
 
 <!-- STATUS:FIM -->
 
+Os [quatro volumes únicos em português](obras/derivadas/README.md) têm fontes editáveis e um processo próprio de montagem. Eles ficam fora da contagem de tradução acima.
+
 ---
 
 ## 🚀 Como Revisar um Volume
